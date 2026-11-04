@@ -1,0 +1,180 @@
+[
+ {
+  "id": "13230427",
+  "name": "Donerios s.r.o. - Čištění kanalizace 24/7",
+  "phone": "+420 608 608 962",
+  "phoneE164": "+420608608962",
+  "phones": [
+   "+420 608 608 962"
+  ],
+  "email": "admin@cisteni24.cz",
+  "emails": [
+   "admin@cisteni24.cz"
+  ],
+  "website": "https://www.cisteni24.cz",
+  "ico": "05143012",
+  "dataBoxId": "eqkwsys",
+  "categories": [
+   "Čištění kanalizací",
+   "Revize",
+   "Kanalizace",
+   "Instalatérství",
+   "Služby a řemesla",
+   "Komunální a městské služby",
+   "Čistírny odpadních vod a kanalizací",
+   "Technické služby",
+   "Instalatérství a topenářství",
+   "Úklid, údržba a čištění",
+   "Služby pro dům, byt a zahradu",
+   "Vodárenství",
+   "Zemní a výkopové práce",
+   "Služby pro firmy"
+  ],
+  "tags": [
+   "Čištění odpadu",
+   "Čištění potrubí",
+   "Kanalizační potrubí",
+   "Domácí čistička odpadních vod",
+   "Odpadní potrubí",
+   "Revize kanalizace",
+   "Zkouška těsnosti kanalizace",
+   "Trasování kanalizace",
+   "Odvětrání kanalizace",
+   "Opravy kanalizací",
+   "Bezvýkopová oprava kanalizace",
+   "Prohlídka kanalizace",
+   "Čištění odpadního potrubí",
+   "Tlaková kanalizace",
+   "Rozvody vody",
+   "Havárie kanalizace",
+   "Venkovní kanalizace",
+   "Tlakové čištění odpadů",
+   "Ekologie",
+   "Vodoměry"
+  ],
+  "features": [
+   "Platba kartou",
+   "Nonstop pohotovost"
+  ],
+  "street": "Na Jarově 2424/2",
+  "city": "Praha, Žižkov",
+  "postalCode": "13000",
+  "country": "CZ",
+  "address": "Na Jarově 2424/2, 130 00 Praha, Žižkov",
+  "latitude": 50.088044,
+  "longitude": 14.490813,
+  "rating": 4.4,
+  "ratingPercent": 87.3,
+  "reviewCount": 10,
+  "openingHours": [
+   "Středa Nonstop",
+   "Čtvrtek Nonstop",
+   "Pátek Nonstop",
+   "Sobota Nonstop",
+   "Neděle Nonstop",
+   "Pondělí Nonstop",
+   "Úterý Nonstop"
+  ],
+  "openNowText": "Otevřeno · Nonstop",
+  "description": "Nabízíme strojní čištění a tlakové čištění veškerého potrubí od průměru 40 mm až do průměru 600 mm. Od bytových odpadů, domovních odpadů, panelových stoupaček, komerčních odpadů až po veřejné kanalizace. Revize potrubí inspekční kamerou. Rekonstrukce kanalizace, instalace jímek a dešťovek.",
+  "socialLinks": [
+   "https://www.youtube.com/channel/UCgowAwBxEQmYuNC5ooSd6nA/videos",
+   "https://www.instagram.com/kanaltechnic?igsh=ODhrcGx4ajBudmFh"
+  ],
+  "recommended": true,
+  "logo": "https://d48-a.sdn.cz/d_48/c_img_G_I/TXr5Hq.png?fl=res,48,48,1",
+  "image": "https://d48-a.sdn.cz/d_48/c_img_QI_G/c54Ex.jpeg?fl=res,600,400,3,ffffff",
+  "url": "https://www.firmy.cz/detail/13230427-donerios-s-r-o-cisteni-kanalizace-24-7-praha-zizkov.html",
+  "searchInput": "Instalatérství Praha",
+  "searchUrl": "https://www.firmy.cz/Remesla-a-sluzby/Remesla/Instalaterstvi-a-topenarstvi/Instalaterstvi/kraj-praha",
+  "position": 1,
+  "detailsScraped": true,
+  "scrapedAt": "2026-10-27T23:41:51.175Z"
+ },
+ {
+  "id": "692586",
+  "name": "AAA - Záchranná technická služba, spol. s r.o.",
+  "phone": "+420 602 290 291",
+  "phoneE164": "+420602290291",
+  "phones": [
+   "+420 602 290 291",
+   "+420 800 290 291"
+  ],
+  "email": "aaa@zts.cz",
+  "emails": [
+   "aaa@zts.cz",
+   "objednavky@zts.cz"
+  ],
+  "website": "https://www.zts.cz",
+  "ico": "25077422",
+  "dataBoxId": "hq8ijg4",
+  "categories": [
+   "Instalatérství a topenářství",
+   "Instalatérství",
+   "Topenářství",
+   "Havarijní servis",
+   "Revize",
+   "Revize tlakových a plynových zařízení",
+   "Elektrorevize",
+   "Revize plynových zařízení",
+   "Kanalizace",
+   "Čištění kanalizací",
+   "Elektromontážní a elektroinstalační práce",
+   "Sklenářství",
+   "Servisy plynospotřebičů",
+   "Instalace plynu a plynařské práce",
+   "Plynoservisy a plynové spotřebiče",
+   "Zámečnictví"
+  ],
+  "tags": [
+   "Technické služby",
+   "Elektrikáři",
+   "Zasklívání oken",
+   "Bojler",
+   "Revizní zprávy",
+   "Revize kanalizace",
+   "Revize plynu",
+   "Čištění potrubí",
+   "Bezpečnostní sklo",
+   "Plynový kotel",
+   "Opravy elektroinstalace",
+   "Akvária"
+  ],
+  "features": [
+   "Nonstop pohotovost"
+  ],
+  "street": "Stejskalova 15/12",
+  "city": "Praha, Libeň",
+  "postalCode": "18000",
+  "country": "CZ",
+  "address": "Stejskalova 15/12, 180 00 Praha, Libeň",
+  "latitude": 50.109701,
+  "longitude": 14.472929,
+  "rating": 2.8,
+  "ratingPercent": 56.8,
+  "reviewCount": 15,
+  "openingHours": [
+   "Středa Nonstop",
+   "Čtvrtek Nonstop",
+   "Pátek Nonstop",
+   "Sobota Nonstop",
+   "Neděle Nonstop",
+   "Pondělí Nonstop",
+   "Úterý Nonstop"
+  ],
+  "openNowText": "Otevřeno · Nonstop",
+  "description": "Komplexní servis v oborech: instalatéři, elektrikáři, topenáři, plynaři, sklenáři, zámečníci, kanalizace, revize, opravy kotlů. Běžné opravy a havárie. Rekonstrukce a opravy všech rozvodů. Nonstop dispečink - bezplatná linka.",
+  "socialLinks": [
+   "https://www.facebook.com/AAA-Z%C3%A1chrann%C3%A1-technick%C3%A1-slu%C5%BEba-126939987343399/"
+  ],
+  "recommended": false,
+  "logo": "https://d48-a.sdn.cz/d_48/c_img_H_B/chNHP3.png?fl=res,48,48,1",
+  "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/DYvth4.jpeg?fl=res,600,400,3,ffffff",
+  "url": "https://www.firmy.cz/detail/692586-aaa-zachranna-technicka-sluzba-praha-liben.html",
+  "searchInput": "Instalatérství Praha",
+  "searchUrl": "https://www.firmy.cz/Remesla-a-sluzby/Remesla/Instalaterstvi-a-topenarstvi/Instalaterstvi/kraj-praha",
+  "position": 12,
+  "detailsScraped": true,
+  "scrapedAt": "2026-10-27T23:41:51.890Z"
+ }
+]
