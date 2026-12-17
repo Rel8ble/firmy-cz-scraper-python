@@ -29,7 +29,7 @@ run = client.actor("rel8ble/firmy-cz-scraper").call(run_input={
     "regions": ["praha"],
     "maxResultsPerSearch": 50,
 })
-for company in client.dataset(run["defaultDatasetId"]).iterate_items():
+for company in client.dataset(run.default_dataset_id).iterate_items():
     print(company["name"], company.get("ico"), company.get("email"))
 ```
 
